@@ -1,0 +1,7 @@
+# Add this section to ~/.codex/config.toml
+# Update the cwd path to where you cloned the repo
+
+[mcp_servers.mails-bridge]
+command = "uv"
+args = ["run", "python", "main.py"]
+cwd = "/path/to/mcp-plugins/claude/mails-bridge/server"
